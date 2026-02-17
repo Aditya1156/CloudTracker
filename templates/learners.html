@@ -1,0 +1,9 @@
+<h2>Fast Learners (>=15)</h2>
+{% for s in fast %}
+{{ s[0] }} - {{ s[1] }} marks<br>
+{% endfor %}
+
+<h2>Slow Learners (<10)</h2>
+{% for s in slow %}
+{{ s[0] }} - {{ s[1] }} marks<br>
+{% endfor %}

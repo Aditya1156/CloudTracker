@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Faculty Dashboard</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="form-box">
+<h2>Add Student Data</h2>
+<form method="post">
+<input type="text" name="usn" placeholder="USN"><br>
+<input type="number" name="marks" placeholder="Marks (Out of 20)"><br>
+<input type="number" name="attendance" placeholder="Attendance (%)"><br>
+<button type="submit">Submit</button>
+</form>
+
+<br>
+<a class="btn" href="/download/slow">Download Slow Learners</a>
+<a class="btn" href="/download/fast">Download Fast Learners</a>
+<a class="btn" href="/logout">Logout</a>
+</div>
+</body>
+</html>
